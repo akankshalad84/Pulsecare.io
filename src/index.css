@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #FDFCF8;
+    color: #2C2C2C;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Georgia', serif;
+    letter-spacing: -0.015em;
+  }
+}
+
+/* Custom Natural Tones utility helpers */
+.font-serif-theme {
+  font-family: 'Georgia', serif;
+}
+
+.bg-natural-bg {
+  background-color: #FDFCF8;
+}
+
+.bg-natural-card {
+  background-color: #FFFFFF;
+}
+
+.bg-natural-stone {
+  background-color: #F5F5F0;
+}
+
+.bg-natural-stone-light {
+  background-color: #FBFBF8;
+}
+
+.bg-natural-olive {
+  background-color: #5A5A40;
+}
+
+.bg-natural-olive-dark {
+  background-color: #484833;
+}
+
+.text-natural-dark {
+  color: #2C2C2C;
+}
+
+.text-natural-muted {
+  color: #7A7A6A;
+}
+
+.text-natural-olive {
+  color: #5A5A40;
+}
+
+.border-natural {
+  border-color: #E5E5DF;
+}
+
+.border-natural-light {
+  border-color: #F0F0E8;
+}
+
